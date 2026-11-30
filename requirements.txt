@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+streamlit
+matplotlib
+plotly
+joblib
+scapy>=2.5.0

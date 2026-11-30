@@ -1,0 +1,50 @@
+# ============================================================
+# Network Intrusion Detection System - .gitignore
+# ============================================================
+
+# --- Python virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Python bytecode and caches ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.hypothesis/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Large datasets (regenerable from CIC-IDS2017 public source) ---
+data/raw/
+data/raw_friday/
+data/processed/
+data/processed_friday/
+data/processed_friday/*.csv
+
+# --- 300 MB offline-only KNN artifact (too large for GitHub) ---
+models_friday/knn_model.joblib
+
+# --- SQLite runtime journals ---
+*.db-wal
+*.db-shm
+*.db-journal
+
+# --- Diagnostic scratch files ---
+nmap_diag.jsonl
+nmap_pkt_diag.jsonl
+*.tmp
+
+# --- OS artifacts ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- IDE ---
+.vscode/
+.idea/
+# --- Backup files
+*.bak

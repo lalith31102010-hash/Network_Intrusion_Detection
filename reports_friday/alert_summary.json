@@ -1,0 +1,16 @@
+{
+  "High": {
+    "DDoS": 25600
+  },
+  "Low": {
+    "High Traffic Volume": 15164,
+    "Sensitive Port Access": 435,
+    "Bot": 312,
+    "Anomalous Duration": 10
+  },
+  "Medium": {
+    "PortScan": 31758,
+    "High Packet Rate": 9403,
+    "Bot": 126
+  }
+}
